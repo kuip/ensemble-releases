@@ -1,0 +1,27 @@
+Ensemble Releases License
+Copyright (c) 2026 Kuip Limited, Ireland
+All rights reserved.
+
+This repository distributes Ensemble release artifacts (compiled binaries,
+installers, and packaged runtime files).
+
+Permission is granted to install and use the released binaries, in both
+commercial and non-commercial environments.
+
+Except for the permission above, no rights are granted.
+
+You may not:
+- copy, redistribute, sublicense, rent, lease, or sell the binaries;
+- modify, adapt, reverse engineer, decompile, or disassemble the binaries,
+  except where such restriction is prohibited by applicable law;
+- remove or alter copyright, trademark, or other proprietary notices.
+
+This license does not grant any rights to source code.
+
+The software is provided "as is", without warranty of any kind, express or
+implied, including but not limited to merchantability, fitness for a
+particular purpose, and non-infringement.
+
+To the maximum extent permitted by law, Kuip Limited shall not be liable for
+any claim, damages, or other liability arising from, out of, or in connection
+with the software or its use.
